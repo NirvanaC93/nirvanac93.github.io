@@ -9,8 +9,8 @@ window.SITE_CONTENT = {
   researchSummary: "My academic research has focused on number theory and arithmetic geometry, particularly arithmetic aspects of algebraic curves and abelian varieties, Galois representations, reduction types, conductors and local-global principles. I have also worked on the formalisation of mathematics in Lean, and continue to be interested in the connections between rigorous mathematical reasoning and computation.",
   topics: ["Number Theory", "Arithmetic Geometry", "Formalisation in Lean", "Machine Learning"],
   researchProjects: [
-    { date: "2026", title: "Neural network for Lucky Numbers", event: "Machine Learning", authors: "A personal project exploring the use of a neural network to play the board game Lucky Numbers. For further information, please feel free to get in touch." },
-    { date: "14–19 June 2026", title: "Formalizing local-to-global results in Lean", url: "https://mariainesdff.github.io/HassePrinciple/", event: "Women in Numbers 7", eventUrl: "https://womeninnumbertheory.org/future-conferences/win7-2026/", place: "BIRS, Banff · workshop participant", authors: "Co-leader of an ongoing collaborative project developed during the workshop." }
+    { date: "December 2026", title: "Machine learning experiments", event: "Personal project", authors: "Exploratory experiments with machine learning methods." },
+    { date: "14–19 June 2026", title: "Formalizing local-to-global results in Lean", url: "https://mariainesdff.github.io/HassePrinciple/", event: "Women in Numbers 7", eventUrl: "https://womeninnumbertheory.org/future-conferences/win7-2026/", place: "BIRS, Banff · workshop participant", authors: "Co-leader of a collaborative project developed during the workshop." }
   ],
   links: {
     email: "nirvanac93@gmail.com",
@@ -58,7 +58,7 @@ window.SITE_CONTENT = {
     { date: "2021", title: "Young Researchers in Mathematics 10", event: "Co-organiser", place: "University of Bristol" },
     { date: "2020–2021", title: "Linfoot Number Theory Seminar", event: "Co-organiser", place: "University of Bristol" }
   ],
-  teachingSummary: "I have taught mathematics at undergraduate and master’s level in Italy and the Netherlands, and contributed to research-school teaching.",
+  teachingSummary: "Alongside university teaching in Italy and the Netherlands, I have worked as a mathematics tutor and a physics teacher in non-university educational settings.",
   teaching: [
     { period: "2025–2026", title: "Matematica", institution: "University of Padova · Department of Pharmaceutical Sciences" },
     { period: "2024–2025", title: "Algebra lineare e geometria", institution: "University of Padova · Department of Information Engineering" },
