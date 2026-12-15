@@ -62,40 +62,40 @@
       empty:"More information will be added soon.", courseMaterials:"Course materials", slides:"Slides", recording:"Watch recording"
     },
     it: {
-      skip:"Vai al contenuto", menu:"Menu", navProjects:"Progetti", navPublications:"Pubblicazioni", navTalks:"Seminari e attività", navTeaching:"Didattica", navAbout:"Profilo",
-      sectionProjects:"Progetti e interessi", selectedProjects:"Progetti selezionati", sectionPublications:"Pubblicazioni e preprint", publications:"Pubblicazioni", preprints:"Preprint",
-      sectionTalks:"Seminari e attività accademiche", selectedTalks:"Seminari selezionati", organisedEvents:"Eventi organizzati", sectionTeaching:"Esperienza didattica", sectionAbout:"Profilo", elsewhere:"Link",
+      skip:"Vai al contenuto", menu:"Menu", navProjects:"Progetti", navPublications:"Pubblicazioni", navTalks:"Seminari e conferenze", navTeaching:"Didattica", navAbout:"Chi sono",
+      sectionProjects:"Progetti e interessi", selectedProjects:"Alcuni progetti", sectionPublications:"Pubblicazioni e preprint", publications:"Pubblicazioni", preprints:"Preprint",
+      sectionTalks:"Seminari e attività accademiche", selectedTalks:"Seminari e conferenze", organisedEvents:"Eventi organizzati", sectionTeaching:"Attività didattica", sectionAbout:"Chi sono", elsewhere:"Mi trovi anche su",
       footerNote:"Realizzato con cura · Ospitato su GitHub Pages", backToTop:"Torna all'inizio ↑", position:"Matematica",
-      intro:"Sono una matematica con una formazione in teoria dei numeri e geometria aritmetica. Mi interessano anche i metodi formali, il machine learning e gli approcci matematici alla risoluzione dei problemi.",
-      researchSummary:"La mia attività di ricerca si è concentrata sulla teoria dei numeri e sulla geometria aritmetica, in particolare sugli aspetti aritmetici delle curve algebriche e delle varietà abeliane, sulle rappresentazioni di Galois, sui tipi di riduzione, sui conduttori e sui principi locale-globale. Mi sono inoltre occupata di formalizzazione della matematica con Lean e continuo a interessarmi alle connessioni tra ragionamento matematico rigoroso e calcolo.",
+      intro:"Sono una matematica e mi occupo principalmente di teoria dei numeri e geometria aritmetica. Mi interessano anche la formalizzazione della matematica, il machine learning e gli approcci matematici alla risoluzione dei problemi.",
+      researchSummary:"La mia attività di ricerca si è svolta nell'ambito della teoria dei numeri e della geometria aritmetica. Mi sono occupata in particolare di curve algebriche e varietà abeliane, rappresentazioni di Galois, tipi di riduzione, conduttori e principi locale-globale. Ho inoltre lavorato alla formalizzazione della matematica con Lean e mi interessa il rapporto tra dimostrazioni rigorose e strumenti di calcolo.",
       topics:["Teoria dei numeri","Geometria aritmetica","Formalizzazione con Lean","Machine learning"],
-      teachingSummary:"Accanto all'insegnamento universitario in Italia e nei Paesi Bassi, ho lavorato come tutor di matematica e insegnante di fisica in contesti formativi non universitari.",
-      about:"Sono una matematica, ho conseguito il dottorato in Matematica all'Università di Bristol nel 2021, dopo gli studi all'Università di Pisa e alla Scuola Normale Superiore. Ho svolto attività di ricerca presso la Vrije Universiteit Amsterdam, l'Università di Strasburgo e l'Università di Padova. Il mio lavoro accademico si è concentrato sulla teoria dei numeri e sulla geometria aritmetica, affiancate da collaborazioni sulla formalizzazione della matematica con Lean. Mi interessa inoltre esplorare approcci computazionali ai problemi matematici, incluso il machine learning.",
+      teachingSummary:"Ho insegnato matematica a livello universitario in Italia e nei Paesi Bassi. Ho inoltre lavorato come tutor di matematica e insegnante di fisica in altri contesti formativi.",
+      about:"Ho conseguito il dottorato in Matematica all'Università di Bristol nel 2021, dopo aver studiato all'Università di Pisa e alla Scuola Normale Superiore. In seguito ho svolto attività di ricerca presso la Vrije Universiteit Amsterdam, l'Università di Strasburgo e l'Università di Padova. Mi sono occupata soprattutto di teoria dei numeri e geometria aritmetica, partecipando anche a progetti di formalizzazione della matematica con Lean. Tra i miei interessi ci sono inoltre gli approcci computazionali ai problemi matematici e il machine learning.",
       projects:[
-        {event:"Progetto personale",authors:"Sperimentazioni esplorative con metodi di machine learning."},
-        {place:"BIRS, Banff · partecipante al workshop",authors:"Co-responsabile di un progetto collaborativo sviluppato durante il workshop."}
+        {event:"Progetto personale",authors:"Prime esplorazioni di metodi di machine learning."},
+        {place:"BIRS, Banff · partecipante al workshop",authors:"Co-responsabile di un progetto collaborativo nato durante il workshop."}
       ],
-      talksNote:"Le slide sono collegate quando disponibili pubblicamente; per gli altri seminari, è possibile contattarmi per richiederne una copia.",
+      talksNote:"Le slide sono disponibili ai link indicati, dove presenti. Per i materiali non pubblicati, puoi scrivermi.",
       talks:[
         {place:"Online"},
         {place:"Palazzone di Cortona · seminario di ricerca"},
         {place:"Universitat de Barcelona · poster"},
         {place:"Università del Salento · online"},
-        {place:"Cheltenham · conferenza su invito"},
+        {place:"Cheltenham · conferenza plenaria"},
         {place:"Online"},
         {place:"Università della Calabria · seminario su invito"},
         {place:"Scuola Normale Superiore · seminario su invito"},
         {place:"University of Bath · seminario su invito"},
         {place:"Università di Heidelberg"},
-        {place:"CIRM · comunicazione"},
+        {place:"CIRM · intervento"},
         {place:"Online · seminario su invito"}
       ],
       events:[
-        {event:"Organizzatrice",place:"Maglie, Italia"},
-        {event:"Organizzatrice locale",place:"Università di Utrecht"},
-        {event:"Co-organizzatrice",place:"Università di Bristol"},
-        {event:"Co-organizzatrice",place:"Università di Bristol"},
-        {event:"Co-organizzatrice",place:"Università di Bristol"}
+        {event:"Organizzazione",place:"Maglie, Italia"},
+        {event:"Organizzazione locale",place:"Università di Utrecht"},
+        {event:"Co-organizzazione",place:"Università di Bristol"},
+        {event:"Co-organizzazione",place:"Università di Bristol"},
+        {event:"Co-organizzazione",place:"Università di Bristol"}
       ],
       teaching:[
         {institution:"Università di Padova · Dipartimento di Scienze del Farmaco"},
@@ -106,9 +106,9 @@
         {title:"Algebra lineare",institution:"Amsterdam University College"},
         {title:"Seminario magistrale di algebra e geometria",institution:"Vrije Universiteit Amsterdam · con Rob de Jeu"},
         {title:"Tutor di matematica",institution:"LGEducation srl"},
-        {title:"Insegnante di fisica",institution:"AFORISMA School of Future"}
+        {title:"Docente di fisica",institution:"AFORISMA School of Future"}
       ],
-      empty:"Ulteriori informazioni saranno aggiunte prossimamente.", courseMaterials:"Materiale didattico", slides:"Slide", recording:"Guarda la registrazione"
+      empty:"Altre informazioni saranno disponibili prossimamente.", courseMaterials:"Materiale didattico", slides:"Slide", recording:"Guarda il video"
     }
   };
   const renderEntries = (items, note = "", locale = "en", translations = []) => {
