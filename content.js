@@ -4,11 +4,12 @@
 */
 window.SITE_CONTENT = {
   name: "Nirvana Coppola",
-  position: "Postdoctoral Researcher · University of Padova",
-  intro: "I am a mathematician working in number theory and arithmetic geometry, with an interest in the formalisation of mathematics using Lean.",
-  researchSummary: "My research lies at the intersection of number theory and arithmetic geometry. I work on arithmetic aspects of algebraic curves and abelian varieties, including Galois representations, reduction types, conductors and local-global principles. I am also interested in the formalisation of mathematics in Lean, particularly in number theory.",
-  topics: ["Number Theory", "Arithmetic Geometry", "Formalisation in Lean"],
+  position: "Mathematician",
+  intro: "I am a mathematician with a background in number theory and arithmetic geometry. My interests also include formal methods, machine learning, and mathematical approaches to problem-solving.",
+  researchSummary: "My academic research has focused on number theory and arithmetic geometry, particularly arithmetic aspects of algebraic curves and abelian varieties, Galois representations, reduction types, conductors and local-global principles. I have also worked on the formalisation of mathematics in Lean, and continue to be interested in the connections between rigorous mathematical reasoning and computation.",
+  topics: ["Number Theory", "Arithmetic Geometry", "Formalisation in Lean", "Machine Learning"],
   researchProjects: [
+    { date: "2026", title: "Neural network for Lucky Numbers", event: "Machine Learning", authors: "A personal project exploring the use of a neural network to play the board game Lucky Numbers. For further information, please feel free to get in touch." },
     { date: "14–19 June 2026", title: "Formalizing local-to-global results in Lean", url: "https://mariainesdff.github.io/HassePrinciple/", event: "Women in Numbers 7", eventUrl: "https://womeninnumbertheory.org/future-conferences/win7-2026/", place: "BIRS, Banff · workshop participant", authors: "Co-leader of an ongoing collaborative project developed during the workshop." }
   ],
   links: {
@@ -69,5 +70,5 @@ window.SITE_CONTENT = {
     { period: "2023–2024", title: "Mathematics Tutor", institution: "LGEducation srl", url: "https://class.lgeducation.it/presentazione-matematica" },
     { period: "2023", title: "Physics Teacher", institution: "AFORISMA School of Future" }
   ],
-  about: "I am a postdoctoral researcher at the University of Padova. I received my PhD in Mathematics from the University of Bristol in 2021, after studying at the University of Pisa and the Scuola Normale Superiore. Before joining Padova, I held postdoctoral positions at Vrije Universiteit Amsterdam and the University of Strasbourg. Alongside my research in number theory and arithmetic geometry, I contribute to the formalisation of mathematics in Lean.",
+  about: "I am a mathematician with a PhD in Mathematics from the University of Bristol (2021), following my studies at the University of Pisa and the Scuola Normale Superiore. I have held research positions at Vrije Universiteit Amsterdam, the University of Strasbourg and the University of Padova. My academic work has centred on number theory and arithmetic geometry, alongside collaborations in the formalisation of mathematics using Lean. I am also interested in exploring computational approaches to mathematical problems, including machine learning.",
 };
